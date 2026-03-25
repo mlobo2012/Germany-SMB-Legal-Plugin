@@ -1,6 +1,6 @@
 # Germany SMB Legal Plugin for Claude Code
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License](https://img.shields.io/badge/License-Apache%202.0%20%2B%20Commons%20Clause-blue.svg)](LICENSE)
 [![Claude Code Compatible](https://img.shields.io/badge/Claude%20Code-Compatible-blueviolet)](https://claude.ai)
 
 A comprehensive AI-powered German legal assistant for small and medium-sized businesses (KMU), built as a plugin for [Claude Code](https://claude.ai). Covers all major practice areas of German federal law (Bundesrecht) with key state-level (Landesrecht) variations. Features 16+ interactive calculators and compliance checkers for employment law, tax, data protection, contract review, and more.
@@ -152,10 +152,14 @@ See [CONNECTORS.md](CONNECTORS.md) for the full list of supported integrations.
 
 Contributions are welcome. Please ensure all legal content is accurate and up-to-date with current German law (Bundesrecht).
 
+## Das Beste aus diesem Plugin herausholen?
+
+Wenn Sie Hilfe bei der Einrichtung benötigen, das Plugin an die Arbeitsabläufe Ihrer Kanzlei anpassen möchten oder einfach besprechen möchten, was möglich ist — [kontaktieren Sie AI Heroes](https://www.ai-heroes.co/contact). Wir entwickeln diese Tools, um so viel Mehrwert wie möglich zu schaffen, und Ihr Feedback treibt das an.
+
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+[Apache 2.0 + Commons Clause](LICENSE) — free for private and internal business use. Commercial resale is not permitted.
 
 ---
 
-**Built by [AI Heroes](https://www.ai-heroes.co)** | MIT License | Claude Code Compatible
+**Built by [AI Heroes](https://www.ai-heroes.co)** | Apache 2.0 + Commons Clause | Claude Code Compatible
