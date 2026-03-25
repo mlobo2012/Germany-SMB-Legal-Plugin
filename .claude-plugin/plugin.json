@@ -1,0 +1,9 @@
+{
+  "name": "germany-legal",
+  "version": "1.0.0",
+  "description": "Comprehensive German legal assistant for SMBs — covers all major practice areas of German federal law (Bundesrecht) with key state-level variations. Features 16+ interactive calculators and compliance checkers for employment law, tax, data protection, contract review, and more.",
+  "author": {
+    "name": "AI Heroes",
+    "url": "https://www.ai-heroes.co"
+  }
+}
