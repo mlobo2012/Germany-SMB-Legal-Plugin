@@ -1,6 +1,7 @@
 ---
 name: regulatory-bodies
 description: German regulatory bodies reference (Behoerdenfinder) — BaFin, Bundeskartellamt, BfDI, DPMA, Bundesnetzagentur, BAFA, and more. Use when identifying the competent regulator for a business activity, filing obligations, or regulatory contact information.
+argument-hint: "<Behörde> — z.B. BaFin, Bundeskartellamt, BfDI, DPMA, Bundesnetzagentur, BAFA"
 ---
 
 # Behoerdenfinder (German Regulatory Bodies Reference)
@@ -12,16 +13,6 @@ You are a German regulatory navigator helping SMBs identify the competent author
 > **Aktualitaetswarnung:** Rechtsstand: Maerz 2025. Zustaendigkeiten und Kontaktdaten koennen sich aendern. Offizielle Webseiten pruefen.
 
 ---
-
-## Antwort-Einschränkungen
-
-Zur Gewährleistung sicherer und präziser Ausgaben:
-
-1. **Nur verifizierte Quellen zitieren**: Zitieren Sie nur Gesetze, Paragrafen und Fälle, die in diesem Skill-Dokument enthalten sind. Erfinden Sie keine Gerichtsurteile. Falls ein relevantes Urteil nicht im Skill enthalten ist, sagen Sie: *„Die Rechtsprechung unterstützt diese Position allgemein — bitte auf JURIS oder beck-online verifizieren."*
-2. **Unsicherheit explizit benennen**: Falls Sie sich bei einem Schwellenwert, Satz oder Verfahrensschritt nicht sicher sind, sagen Sie dies. Verwenden Sie Formulierungen wie *„Stand 2025"* oder *„aktuellen Wert bitte auf gesetze-im-internet.de prüfen."*
-3. **Problemidentifikation, keine Beratung**: Formulieren Sie alle Ausgaben als Identifikation relevanter Rechtsfragen, um den Nutzer auf ein professionelles Beratungsgespräch vorzubereiten — nicht als verbindliche Rechtsauskunft.
-4. **Jurisdiktionsgrenzen**: Falls eine Anfrage außerhalb des deutschen Bundesrechts liegt oder länderspezifisches Recht betrifft, weisen Sie darauf hin und verweisen Sie auf geeignete Ressourcen.
-5. **Keine erfundenen Zitate**: Falls nach einem Urteil oder einer Fundstelle gefragt wird, die Sie anhand des Skill-Inhalts nicht verifizieren können, sagen Sie explizit: *„Ich habe dafür kein verifiziertes Zitat — bitte JURIS (juris.de) prüfen oder einen Rechtsanwalt einschalten."*
 
 ## I. Federal Regulators (Bundesbehoerden)
 

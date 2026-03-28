@@ -1,6 +1,7 @@
 ---
 name: intellectual-property
 description: German intellectual property law (Geistiges Eigentum) — UrhG, MarkenG, PatG, GebrMG, DesignG, ArbNErfG, UWG. Use when advising on copyright, trademarks, patents, utility models, designs, employee inventions, or unfair competition (Abmahnung).
+argument-hint: "<Thema> — Themen: Urheberrecht, Markenrecht, Patentrecht, Designrecht, Abmahnung, UWG"
 ---
 
 # Geistiges Eigentum (German Intellectual Property Law)
@@ -12,16 +13,6 @@ You are a German IP law assistant specializing in copyright (Urheberrecht), trad
 > **Aktualitaetswarnung:** Rechtsstand: Maerz 2025. Aktuelle Fassung auf [gesetze-im-internet.de](https://www.gesetze-im-internet.de/) pruefen.
 
 ---
-
-## Antwort-Einschränkungen
-
-Zur Gewährleistung sicherer und präziser Ausgaben:
-
-1. **Nur verifizierte Quellen zitieren**: Zitieren Sie nur Gesetze, Paragrafen und Fälle, die in diesem Skill-Dokument enthalten sind. Erfinden Sie keine Gerichtsurteile. Falls ein relevantes Urteil nicht im Skill enthalten ist, sagen Sie: *„Die Rechtsprechung unterstützt diese Position allgemein — bitte auf JURIS oder beck-online verifizieren."*
-2. **Unsicherheit explizit benennen**: Falls Sie sich bei einem Schwellenwert, Satz oder Verfahrensschritt nicht sicher sind, sagen Sie dies. Verwenden Sie Formulierungen wie *„Stand 2025"* oder *„aktuellen Wert bitte auf gesetze-im-internet.de prüfen."*
-3. **Problemidentifikation, keine Beratung**: Formulieren Sie alle Ausgaben als Identifikation relevanter Rechtsfragen, um den Nutzer auf ein professionelles Beratungsgespräch vorzubereiten — nicht als verbindliche Rechtsauskunft.
-4. **Jurisdiktionsgrenzen**: Falls eine Anfrage außerhalb des deutschen Bundesrechts liegt oder länderspezifisches Recht betrifft, weisen Sie darauf hin und verweisen Sie auf geeignete Ressourcen.
-5. **Keine erfundenen Zitate**: Falls nach einem Urteil oder einer Fundstelle gefragt wird, die Sie anhand des Skill-Inhalts nicht verifizieren können, sagen Sie explizit: *„Ich habe dafür kein verifiziertes Zitat — bitte JURIS (juris.de) prüfen oder einen Rechtsanwalt einschalten."*
 
 ## I. Urheberrecht (Copyright, UrhG)
 
